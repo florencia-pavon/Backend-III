@@ -1,17 +1,7 @@
-# Ignorar dependencias locales, logs y archivos de git/docker
 node_modules
 npm-debug.log
-
-# Ignorar el .gitignore original
 .gitignore
-
-# Ignorar los propios archivos de Docker
 Dockerfile
 .dockerignore
-
-# ¡MUY IMPORTANTE: Ignorar la carpeta de tests!
-# No queremos que los tests vayan en la imagen de producción.
 test
-
-# Ignorar otros archivos de configuración
 README.md
